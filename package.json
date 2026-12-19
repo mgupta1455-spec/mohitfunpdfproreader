@@ -1,0 +1,26 @@
+{
+  "name": "folio-pdf",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Folio \u2013 a PDF reader for files of any size that synthesizes PDFs into summaries, Q&A quizzes and video. Installable PWA.",
+  "scripts": {
+    "predev": "node scripts/copy-pdf-assets.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/copy-pdf-assets.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "pdfjs-dist": "4.10.38",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "vite": "5.4.11"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
